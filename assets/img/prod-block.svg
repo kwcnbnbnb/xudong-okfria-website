@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="体操镁块">
+<rect width="400" height="300" fill="#EFEDE5"/>
+<g transform="translate(200,130)">
+<path d="M-56 -34 L0 -62 L56 -34 L56 22 L0 50 L-56 22 Z" fill="#1A1E1F"/>
+<path d="M-56 -34 L0 -62 L56 -34 L0 -6 Z" fill="#7C2029"/>
+<path d="M56 -34 L56 22 L0 50 L0 -6 Z" fill="#FFFFFF" stroke="#1A1E1F"/>
+<path d="M-56 -34 L0 -6 L0 50 L-56 22 Z" fill="#5C6465"/>
+</g>
+<text x="200" y="272" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1A1E1F" letter-spacing="2">体操镁块</text>
+<text x="200" y="292" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#5C6465" letter-spacing="1">GYM CHALK BLOCK</text>
+</svg>
