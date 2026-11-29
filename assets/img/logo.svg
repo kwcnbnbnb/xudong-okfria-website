@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" width="320" height="96" role="img" aria-label="OKFRIA 奥克福瑞 邢台旭东科技">
-  <!-- 镁块几何切面标记 -->
-  <g transform="translate(8,8)">
-    <path d="M40 4 L76 20 L76 56 L40 72 L4 56 L4 20 Z" fill="#1A1E1F"/>
-    <path d="M40 4 L76 20 L40 36 L4 20 Z" fill="#7C2029"/>
-    <path d="M76 20 L76 56 L40 72 L40 36 Z" fill="#EFEDE5"/>
-    <path d="M4 20 L40 36 L40 72 L4 56 Z" fill="#5C6465"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" width="360" height="96" role="img" aria-label="OKFRIA 奥克福瑞">
+  <g transform="translate(10,8)">
+    <path d="M36 2 L70 19 L70 55 L36 72 L2 55 L2 19 Z" fill="#0F1113"/>
+    <path d="M36 2 L70 19 L36 36 L2 19 Z" fill="#C8A45C"/>
+    <path d="M70 19 L70 55 L36 72 L36 36 Z" fill="#F4F2EC"/>
+    <path d="M2 19 L36 36 L36 72 L2 55 Z" fill="#5C6465"/>
   </g>
-  <text x="96" y="40" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="3" fill="#1A1E1F">OKFRIA</text>
-  <text x="96" y="64" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="1" fill="#5C6465">奥克福瑞 · 邢台旭东科技</text>
+  <text x="100" y="40" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="800" letter-spacing="5" fill="#0F1113">OKFRIA</text>
+  <text x="100" y="63" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="3" fill="#6B6F70">奥克福瑞 · 邢台旭东科技</text>
 </svg>
