@@ -1,0 +1,84 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# 媒体文件目录
+media_folder: "assets/img"
+public_folder: "/assets/img"
+
+# 站点网址（改为你的正式域名）
+site_url: https://kwcnbnbnb.github.io/xudong-okfria-website/
+display_url: https://kwcnbnbnb.github.io/xudong-okfria-website/
+logo_url: https://kwcnbnbnb.github.io/xudong-okfria-website/assets/img/logo.svg
+
+locale: "zh_Hans"
+
+# 集合定义
+collections:
+  - name: "settings"
+    label: "网站设置"
+    editor:
+      preview: false
+    files:
+      - name: "site"
+        label: "全局设置"
+        file: "content/site.json"
+        format: json
+        fields:
+          - { name: "slogan", label: "品牌口号", widget: "string" }
+          - { name: "slogan_en", label: "口号英文", widget: "string" }
+          - { name: "hero_title", label: "首屏主标题", widget: "string" }
+          - { name: "hero_title_thin", label: "首屏副标题", widget: "string" }
+          - { name: "hero_intro", label: "首屏简介", widget: "text" }
+          - { name: "company_name", label: "公司全称", widget: "string" }
+          - { name: "company_name_en", label: "品牌英文", widget: "string" }
+          - { name: "brand_zh", label: "品牌中文", widget: "string" }
+          - { name: "phone", label: "电话", widget: "string" }
+          - { name: "email", label: "邮箱", widget: "string" }
+          - { name: "address", label: "地址", widget: "string" }
+          - { name: "shop_1688", label: "1688 店铺地址", widget: "string" }
+          - { name: "shop_intl", label: "国际站地址", widget: "string" }
+          - { name: "credit_code", label: "统一社会信用代码", widget: "string" }
+          - { name: "legal_rep", label: "法定代表人", widget: "string" }
+          - { name: "capital", label: "注册资本", widget: "string" }
+          - { name: "work_hours", label: "接待时间", widget: "string" }
+          - name: "stats"
+            label: "信任数据"
+            widget: "list"
+            fields:
+              - { name: "num", label: "数字", widget: "string" }
+              - { name: "label", label: "说明", widget: "string" }
+          - { name: "manifesto", label: "品牌宣言", widget: "text" }
+          - name: "promises"
+            label: "性能承诺"
+            widget: "list"
+            fields:
+              - { name: "title", label: "标题", widget: "string" }
+              - { name: "desc", label: "说明", widget: "text" }
+
+  - name: "products"
+    label: "产品"
+    editor:
+      preview: false
+    files:
+      - name: "products"
+        label: "产品列表"
+        file: "content/products.json"
+        format: json
+        fields:
+          - name: "products"
+            label: "产品"
+            widget: "list"
+            fields:
+              - { name: "name", label: "产品名", widget: "string" }
+              - { name: "name_en", label: "英文名", widget: "string" }
+              - { name: "category", label: "品类", widget: "string" }
+              - { name: "tag", label: "标签", widget: "string" }
+              - { name: "who", label: "适用人群", widget: "string" }
+              - { name: "description", label: "产品描述", widget: "text" }
+              - name: "specs"
+                label: "规格要点"
+                widget: "list"
+                fields:
+                  - { name: "item", label: "要点", widget: "string" }
+              - { name: "image", label: "产品图", widget: "image" }

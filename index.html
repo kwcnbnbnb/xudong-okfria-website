@@ -28,8 +28,8 @@
         <li><a class="nav-link" href="contact.html">联系</a></li>
       </ul>
       <div class="nav-cta">
-        <a class="btn-nav alibaba" href="https://xudonggymchalk.1688.com" target="_blank" rel="noopener">1688</a>
-        <a class="btn-nav intl" href="https://xtrichu.en.alibaba.com" target="_blank" rel="noopener">国际站</a>
+        <a class="btn-nav alibaba" data-site-link="1688" href="https://xudonggymchalk.1688.com" target="_blank" rel="noopener">1688</a>
+        <a class="btn-nav intl" data-site-link="intl" href="https://xtrichu.en.alibaba.com" target="_blank" rel="noopener">国际站</a>
       </div>
     </nav>
   </div>
@@ -41,30 +41,18 @@
   <div class="hero-overlay"></div>
   <div class="container">
     <div class="hero-content">
-      <span class="eyebrow">OKFRIA · 奥克福瑞 · SINCE 2017</span>
-      <h1>每次抓握，<br><span class="thin">皆有把握。</span></h1>
-      <p>专注碳酸镁防滑粉的源头工厂。13 年出口经验，100% 纯净无添加剂，从内丘的 4000㎡ 车间直供全球。</p>
+      <span class="eyebrow">OKFRIA · <span data-site="brand_zh">奥克福瑞</span> · SINCE 2017</span>
+      <h1><span data-site="hero_title">每次抓握，</span><br><span class="thin" data-site="hero_title_thin">皆有把握。</span></h1>
+      <p data-site="hero_intro">专注碳酸镁防滑粉的源头工厂。13 年出口经验，100% 纯净无添加剂，从内丘的 4000㎡ 车间直供全球。</p>
       <div class="hero-actions">
         <a class="btn btn-gold" href="products.html">选购产品</a>
-        <a class="btn btn-ghost" href="https://xtrichu.en.alibaba.com" target="_blank" rel="noopener">国际站询价</a>
+        <a class="btn btn-ghost" data-site-link="intl" href="https://xtrichu.en.alibaba.com" target="_blank" rel="noopener">国际站询价</a>
       </div>
-      <div class="trust-strip">
-        <div class="trust-item">
-          <div class="t-num">4.7<small>/5</small></div>
-          <div class="t-label">国际站评分 · 745 条评价</div>
-        </div>
-        <div class="trust-item">
-          <div class="t-num">13<small> 年</small></div>
-          <div class="t-label">出口经验</div>
-        </div>
-        <div class="trust-item">
-          <div class="t-num">300<small> 吨</small></div>
-          <div class="t-label">年产能</div>
-        </div>
-        <div class="trust-item">
-          <div class="t-num">25<small>%</small></div>
-          <div class="t-label">客户复购率</div>
-        </div>
+      <div class="trust-strip" data-render="trust">
+        <div class="trust-item"><div class="t-num">4.7<small>/5</small></div><div class="t-label">国际站评分 · 745 条评价</div></div>
+        <div class="trust-item"><div class="t-num">13<small> 年</small></div><div class="t-label">出口经验</div></div>
+        <div class="trust-item"><div class="t-num">300<small> 吨</small></div><div class="t-label">年产能</div></div>
+        <div class="trust-item"><div class="t-num">25<small>%</small></div><div class="t-label">客户复购率</div></div>
       </div>
     </div>
   </div>
@@ -76,7 +64,7 @@
     <div class="section-head">
       <span class="eyebrow">我们的执念</span>
     </div>
-    <p class="manifesto">
+    <p class="manifesto" data-site="manifesto">
       别的品牌把"高质量"当作终点，<br>
       我们把它当作<span class="dim">起点</span>。<br>
       一块镁粉，<em>只做一件事</em>——<br>
@@ -118,7 +106,7 @@
       <h2 class="section-title">四种形态，一个承诺</h2>
       <p class="section-lead">从细腻到厚实，找到属于你的手感。</p>
     </div>
-    <div class="grid grid-4">
+    <div class="grid grid-4" data-render="featured-products">
       <a class="card" href="products.html#block">
         <img class="card-img" src="assets/img/prod-block.jpg" alt="磐块 PRO BLOCK" loading="lazy">
         <div class="card-body">
@@ -166,22 +154,10 @@
       <span class="eyebrow">为什么选择我们</span>
       <h2 class="section-title">OKFRIA 性能承诺</h2>
     </div>
-    <div class="promise-grid">
-      <div class="promise-item">
-        <div class="ico">✓</div>
-        <h3>100% 纯净</h3>
-        <p>无添加剂，高防滑、防水、不粘腻，通过出口质检。</p>
-      </div>
-      <div class="promise-item">
-        <div class="ico">✓</div>
-        <h3>源头工厂</h3>
-        <p>自有碳化罐、压滤机、烘干房，跳过中间环节，价格更优。</p>
-      </div>
-      <div class="promise-item">
-        <div class="ico">✓</div>
-        <h3>灵活贴牌</h3>
-        <p>OEM / ODM 定制，免费样品，低起订量，先验货再下单。</p>
-      </div>
+    <div class="promise-grid" data-render="promises">
+      <div class="promise-item"><div class="ico">✓</div><h3>100% 纯净</h3><p>无添加剂，高防滑、防水、不粘腻，通过出口质检。</p></div>
+      <div class="promise-item"><div class="ico">✓</div><h3>源头工厂</h3><p>自有碳化罐、压滤机、烘干房，跳过中间环节，价格更优。</p></div>
+      <div class="promise-item"><div class="ico">✓</div><h3>灵活贴牌</h3><p>OEM / ODM 定制，免费样品，低起订量，先验货再下单。</p></div>
     </div>
   </div>
 </section>
@@ -195,7 +171,7 @@
       <p class="section-lead">已开通 1688 与阿里巴巴国际站，在线看款、询价、下单。</p>
     </div>
     <div class="market-band">
-      <a class="market-card" href="https://xudonggymchalk.1688.com" target="_blank" rel="noopener">
+      <a class="market-card" data-site-link="1688" href="https://xudonggymchalk.1688.com" target="_blank" rel="noopener">
         <div class="market-logo m1688">1688</div>
         <div style="flex:1;">
           <h3>1688 国内批发</h3>
@@ -203,7 +179,7 @@
           <span class="btn btn-solid">进入店铺 →</span>
         </div>
       </a>
-      <a class="market-card" href="https://xtrichu.en.alibaba.com" target="_blank" rel="noopener">
+      <a class="market-card" data-site-link="intl" href="https://xtrichu.en.alibaba.com" target="_blank" rel="noopener">
         <div class="market-logo intl">Intl</div>
         <div style="flex:1;">
           <h3>阿里巴巴国际站</h3>
@@ -237,7 +213,7 @@
     <h2>准备好，握得更稳</h2>
     <p>免费样品 · 低起订量 · 支持贴牌。告诉我们你的规格与数量，24 小时内回复报价。</p>
     <div class="hero-actions">
-      <a class="btn btn-gold" href="https://xtrichu.en.alibaba.com" target="_blank" rel="noopener">国际站询价</a>
+      <a class="btn btn-gold" data-site-link="intl" href="https://xtrichu.en.alibaba.com" target="_blank" rel="noopener">国际站询价</a>
       <a class="btn btn-ghost" href="contact.html">联系我们</a>
     </div>
   </div>
@@ -278,5 +254,6 @@
     document.querySelector('.nav ul').classList.toggle('open');
   });
 </script>
+<script src="assets/js/render.js"></script>
 </body>
 </html>

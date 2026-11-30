@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "name": "磐块",
+      "name_en": "PRO BLOCK",
+      "category": "体操镁块",
+      "tag": "56g · 288块/箱",
+      "who": "体操运动员、器械训练者 · 解决器械打滑、手心出汗",
+      "description": "碳酸镁压制成的方块，器械前抹手，吸汗并增加摩擦。覆膜款表面成膜，防潮便于随身携带；不覆膜款直接接触手心，出粉更快。",
+      "specs": ["单块 56g", "288 块/箱", "覆膜与不覆膜两种"],
+      "image": "assets/img/prod-block.jpg"
+    },
+    {
+      "name": "凝握膏",
+      "name_en": "GRIP PASTE",
+      "category": "膏状防滑粉",
+      "tag": "器械区适用",
+      "who": "多人共用器械的场馆 · 解决器械区扬粉",
+      "description": "半固态膏体，抹开后在手上形成薄膜即可上器械，不用粉袋，器械区不扬粉。用量比散粉省，开封后不易受潮结块。",
+      "specs": ["不飞粉", "多规格分装", "器械区适用"],
+      "image": "assets/img/prod-cream.jpg"
+    },
+    {
+      "name": "云粉球",
+      "name_en": "CLOUD BALL",
+      "category": "镁粉球",
+      "tag": "攀岩抱石",
+      "who": "攀岩与抱石爱好者 · 解决手部沾满白粉、操作不便",
+      "description": "球状镁粉装在透气布袋里，捏袋出粉，手指不会整只沾满白粉，攀岩与抱石时单手可操作。布袋磨破后可整球更换，比散粉干净，也更适合新手。",
+      "specs": ["透气布袋", "攀岩与抱石", "可更换内球"],
+      "image": "assets/img/prod-ball.jpg"
+    },
+    {
+      "name": "隐握液",
+      "name_en": "GHOST GRIP",
+      "category": "透明干手液",
+      "tag": "举重器械",
+      "who": "举重、器械训练者 · 解决白色残留、深色器械友好",
+      "description": "快干型液体防滑剂，涂上几十秒成膜，手心变涩但不留白色残留，适合举重抓杠、器械训练等不宜留白印的场合。透明配方对深色器械与手套友好。",
+      "specs": ["快干", "不留白印", "举重与器械"],
+      "image": "assets/img/prod-liquid.jpg"
+    },
+    {
+      "name": "抱石防滑蜡",
+      "name_en": "BOULDER WAX",
+      "category": "抱石防滑蜡",
+      "tag": "指皮护理",
+      "who": "抱石攀岩者 · 解决指皮摩擦受伤",
+      "description": "涂在指皮与岩点上增加摩擦，同时减少皮肤磨破，常与镁粉配合使用。常温下不软化、不易碎，装在包里不会变形。",
+      "specs": ["常温稳定", "指皮护理", "配合镁粉"],
+      "image": "assets/img/prod-wax.jpg"
+    },
+    {
+      "name": "攀岩粉袋",
+      "name_en": "CHALK BAG",
+      "category": "攀岩粉袋",
+      "tag": "耐磨布袋",
+      "who": "攀岩者 · 解决挂腰倒置漏粉",
+      "description": "束口加腰带的结构，挂腰上倒置也不漏粉，袋身用耐磨布，长期摩擦不起毛。可装散粉，也可直接放镁粉球，开口按常见手掌宽度设计。",
+      "specs": ["束口防漏", "腰带挂扣", "耐磨布袋"],
+      "image": "assets/img/prod-bag.svg"
+    },
+    {
+      "name": "攀岩刷",
+      "name_en": "CLIMBING BRUSH",
+      "category": "攀岩刷",
+      "tag": "岩点清洁",
+      "who": "攀岩馆、抱石爱好者 · 解决岩点积粉打滑",
+      "description": "用来清掉岩点上积的粉与灰，粉层太厚反而打滑。分硬毛与软毛两种，硬毛刷顽固积粉，软毛刷精细点与造型点。",
+      "specs": ["硬毛与软毛", "木柄", "岩点清洁"],
+      "image": "assets/img/prod-brush.svg"
+    },
+    {
+      "name": "镁粉盒与粉架",
+      "name_en": "CHALK BOX",
+      "category": "镁粉盒粉架",
+      "tag": "配套镁块",
+      "who": "器械场馆 · 解决粉体洒落、反复传递",
+      "description": "放在器械区固定位置，多人共用时不用传来传去，粉体也不容易洒一地。盒体带盖，场馆日常打扫的频率能明显降下来。",
+      "specs": ["带盖防洒", "器械区摆放", "配套镁块"],
+      "image": "assets/img/prod-chalkbox.svg"
+    }
+  ]
+}
