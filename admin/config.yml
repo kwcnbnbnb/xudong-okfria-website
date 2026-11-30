@@ -23,6 +23,7 @@ collections:
       - name: "site"
         label: "全局设置"
         file: "content/site.json"
+        extension: json
         format: json
         fields:
           - { name: "slogan", label: "品牌口号", widget: "string" }
@@ -45,6 +46,7 @@ collections:
           - name: "stats"
             label: "信任数据"
             widget: "list"
+            allow_add: true
             fields:
               - { name: "num", label: "数字", widget: "string" }
               - { name: "label", label: "说明", widget: "string" }
@@ -52,6 +54,7 @@ collections:
           - name: "promises"
             label: "性能承诺"
             widget: "list"
+            allow_add: true
             fields:
               - { name: "title", label: "标题", widget: "string" }
               - { name: "desc", label: "说明", widget: "text" }
@@ -64,11 +67,13 @@ collections:
       - name: "products"
         label: "产品列表"
         file: "content/products.json"
+        extension: json
         format: json
         fields:
           - name: "products"
             label: "产品"
             widget: "list"
+            allow_add: true
             fields:
               - { name: "name", label: "产品名", widget: "string" }
               - { name: "name_en", label: "英文名", widget: "string" }
@@ -79,6 +84,7 @@ collections:
               - name: "specs"
                 label: "规格要点"
                 widget: "list"
+                allow_add: true
                 fields:
                   - { name: "item", label: "要点", widget: "string" }
               - { name: "image", label: "产品图", widget: "image" }

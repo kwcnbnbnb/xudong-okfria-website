@@ -99,7 +99,7 @@
           '<h3>' + p.name + '</h3>' +
           '<div class="who">' + p.who + '</div>' +
           '<p>' + p.description + '</p>' +
-          '<ul class="spec-list">' + p.specs.map(function (s) { return '<li>' + s + '</li>'; }).join('') + '</ul>' +
+          '<ul class="spec-list">' + (p.specs || []).map(function (s) { return '<li>' + (typeof s === 'object' ? s.item : s) + '</li>'; }).join('') + '</ul>' +
           '<div style="display:flex; gap:12px; flex-wrap:wrap;">' +
           '<a class="btn btn-solid" href="contact.html">索取报价</a>' +
           '<a class="btn btn-outline" data-site-link="1688" href="https://xudonggymchalk.1688.com" target="_blank" rel="noopener">1688 下单</a>' +
