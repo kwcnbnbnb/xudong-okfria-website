@@ -1,5 +1,6 @@
 backend:
-  name: git-gateway
+  name: github
+  repo: kwcnbnbnb/xudong-okfria-website
   branch: main
 
 # 媒体文件目录
